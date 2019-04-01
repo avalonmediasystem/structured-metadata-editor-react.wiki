@@ -95,6 +95,7 @@ There are 3 state variables in the Redux store;
 
 3. _forms_: an object containing couple of Boolean values to maintain application-wide status for showing and hiding different action buttons and forms. This allows the application to maintain its data integrity by permitting only one action to be performed at a given time. For an example: when editing an item, all the other buttons and forms, which can be used to mutate data are disabled using a property within this state variable called ‘editingDisabled’. 
 
+
 <sup>1</sup>The root element/outer-most element in the structure must be present. The notion of an
 empty structure is a JSON with just one element with the type of ‘div’
 
