@@ -96,15 +96,15 @@ There are 3 state variables in the Redux store;
 3. _forms_: an object containing couple of Boolean values (all set to `false` at initialization) to maintain application-wide status for showing and hiding different UI components;
 * editingDisabled: this allows the application to maintain its data integrity by permitting only one action to be performed at a given time. For an example: when editing an item this Boolean values is used to disable all the other buttons and forms, which can be used to mutate data
 
-<kbd>[[ /dev-guide/images/editing-disabled.png ]]</kbd>
+<kbd>[[ /dev-guide/images/editing-disabled.png| alt=All the other editing and updating action buttons disabled when editing a timespan ]]</kbd>
 
 * structureRetrieved: this Boolean flag is used to conditionally suppress UI components that gets updated when the API call to fetch structure.json fails. In place of the relevant UI components, an alert for the error message is shown
 
-<kbd>[[ /dev-guide/images/structure-error.png ]]</kbd>
+<kbd>[[ /dev-guide/images/structure-error.png| alt=Error alert when API call to fetch structure.json fails ]]</kbd>
 
 * waveformRetrieved: this functions similar to the `structureRetrieved` flag, instead of Structure.json this is set to `true` when Waveform.json is successfully retrieved
 
-<kbd>[[ /dev-guide/images/waveform-error.png ]]</kbd>
+<kbd>[[ /dev-guide/images/waveform-error.png| alt=Error alert when API call to fetch waveform.json fails ]]</kbd>
 
 <sup>1</sup>The root element/outer-most element in the structure must be present. The notion of an
 empty structure is a JSON with just one element with the type of ‘div’
