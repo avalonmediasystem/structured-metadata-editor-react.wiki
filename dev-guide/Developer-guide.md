@@ -67,9 +67,9 @@ This is the data source for the Peaks instance within the application. The URL o
 ## Using Your Own Data
 The application uses a sample master file hosted in a server at Indiana University (www.spruce.dlib.indiana.edu) by default. 
 
-There are 2 ways you can change this in `/src/api/Utils.js` file; 
+There are 2 ways you can change this in [`/src/api/Utils.js`](https://github.com/avalonmediasystem/structured-metadata-editor-react/blob/master/src/api/Utils.js#L6-L8) file; 
 
-1. Use a different back-end server: change the value of the ‘BASE_URL’ to as follows; 
+1. Use a different back-end server: change the value of the `BASE_URL` to as follows; 
 ```
 const BASE_URL = useLocalData ? 
 'http://localhost:3123/data/mock-response-' 
@@ -84,7 +84,7 @@ This will look for the master files in your [`/public/data/`](https://github.com
 ## State Management
 The application uses Redux for state management throughout the whole application. Redux is a predictable state container used in JavaScript application, and React-Redux is the official React binding for Redux.  
 
-There are sets of action creators and reducers for each state variable in the Redux store. These action creators and reducers are in `/src/actions` and `/src/reducers` directories respectively.  
+There are sets of action creators and reducers for each state variable in the Redux store. These action creators and reducers are in [`/src/actions`](https://github.com/avalonmediasystem/structured-metadata-editor-react/tree/master/src/actions) and [`/src/reducers`](https://github.com/avalonmediasystem/structured-metadata-editor-react/tree/master/src/reducers) directories respectively.  
 
 There are 3 state variables in the Redux store; 
 1. _smData_: an array of elements from the structure.json. Every time a user performs an action to change the structure, an action is dispatched to the store to change this state variable 
@@ -99,6 +99,5 @@ There are 3 state variables in the Redux store;
 <sup>1</sup>The root element/outer-most element in the structure must be present. The notion of an
 empty structure is a JSON with just one element with the type of ‘div’
 
-<sup>2</sup>Since we are using a third-party library Peaks.js to render the waveform in the application,
-therefore the format of the JSON must in accordance with the format specified in the Peaks.js
+<sup>2</sup>Since we are using a third-party library Peaks.js to render the waveform in the application, the format of the JSON must be in accordance with the format specified in the Peaks.js
 library
