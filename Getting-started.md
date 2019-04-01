@@ -27,7 +27,7 @@ git clone git@github.com:avalonmediasystem/structured-metadata-editor-react.git
 Install dependencies;
 
 ```
-cd structural-metadata-editor
+cd structured-metadata-editor
 
 yarn install
 ```
