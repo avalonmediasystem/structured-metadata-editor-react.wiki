@@ -39,7 +39,7 @@ To add a new timespan;
 2. Fill in the ‘Title’ field to give a name to the new timespan 
 3. To change the time of the new timespan there are 2 options; 
 * Using form: type in the desired time value separating hours, minutes, and seconds using “:” 
-* Using waveform: drag handles1 on each side of the temporary segment in waveform, which will update the form to reflect the new values from the temporary segment 
+* Using waveform: drag handles<sup>1</sup> on each side of the temporary segment in waveform, which will update the form to reflect the new values from the temporary segment 
 4. Select an option from the ‘Child Of’ drop-down, which determines the parent of the new timespan. 
 5. Click ‘Save’ button to add the new timespan to the structure and waveform, or ‘Cancel’ button to close the form without saving 
 
@@ -82,4 +82,7 @@ To move the existing timespans, to a different zone a ‘Drag-n-Drop' functional
 [[ /user-guide/images/drag-n-drop-after-new.png ]]
 4. Click on the circle icon again
 
+<sup>1</sup>When dragging the handles of the segment in the waveform, the handles will not move over
+other timespans. If you want the timespan to go up-to/start from a time that is already occupied
+by another timespan, you must edit that timespan first
 
