@@ -24,4 +24,8 @@ The waveform visualizes the timespans in the structure against the time of the a
 
 2. When editing a timespan, the editable segment appearing in the waveform in yellow color has drag-able handles on either side. These handles cannot be dragged over another segment
 
+[[ user-guide/images/editing-timespan-new.png ]]
+
 3. When adding a new timespan, if the time ahead of the current time of the play-head in the waveform is already filled with segments, the editor emits an alert
+
+[[ user-guide/images/add-timespan-alert-no-space.png ]]
