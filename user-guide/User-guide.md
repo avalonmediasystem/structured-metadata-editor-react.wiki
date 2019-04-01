@@ -13,3 +13,15 @@ When an item is ingested it creates the top element of the structure with the ti
 |Existing editor|New editor|
 |-----------------------------------------------|------------------------------------------|
 | [[/user-guide/images/root-element-existing.png]] | [[/user-guide/images/root-element-new.png]] |
+
+## Interacting with Waveform
+
+The waveform visualizes the timespans in the structure against the time of the audio file. To change segments in the waveform, the timespans in the structure needs to be edited.
+
+### Validation Rules
+
+1. Segments do not overlap, this applies to timespans in the structure
+
+2. When editing a timespan, the editable segment appearing in the waveform in yellow color has drag-able handles on either side. These handles cannot be dragged over another segment
+
+3. When adding a new timespan, if the time ahead of the current time of the play-head in the waveform is already filled with segments, the editor emits an alert
