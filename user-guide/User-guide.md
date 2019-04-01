@@ -77,7 +77,9 @@ To move the existing timespans, to a different zone a ‘Drag-n-Drop' functional
 
 1. Click on the circle icon in the timespan item in the structure
 2. The editor shows the possible drop-zones for the selected timespan
+[[ /user-guide/images/drag-n-drop-before-new.png ]]
 3. Drag the timespan into a preferred zone and release it
+[[ /user-guide/images/drag-n-drop-after-new.png ]]
 4. Click on the circle icon again
 
 
