@@ -14,14 +14,14 @@ Each UI component seen in the application is a React component. The application 
 
 All the actions to change/update the structure goes through the Redux store, which manages the consistency of the state throughout the application. 
 
-To view and interact with the waveform, the application uses a 3rd party library, [Peaks.js](https://github.com/bbc/peaks.js). This allows the user to accurately define timespans and give a visual representation of each timespan with respect to time. 
+To view and interact with the waveform, the application uses a 3<sup>rd</sup> party library, [Peaks.js](https://github.com/bbc/peaks.js). This allows the user to accurately define timespans and give a visual representation of each timespan with respect to time. 
 
-<kbd>[[ /dev-guide/images/sme-overview.png ]]</kbd>
+<kbd>[[ /dev-guide/images/sme-overview.png|alt=Overview of the main components interacting with each other within application and external components]]</kbd>
 
 
 ## Peaks.js - 3<sup>rd</sup> party library
 
-This is a modular JavaScript component developed by BBC R&D to display and interact with audio waveforms in a browser. This helps users to clip audio segments accurately with back-end API serving waveform data in either `.dat` or `. json` formats. In this application we are using a JSON file to serve the audio waveform data, which is constructed in accordance with a format Peaks.js supports. 
+This is a modular JavaScript component developed by [BBC R&D](https://www.bbc.co.uk/rd) to display and interact with audio waveforms in a browser. This helps users to clip audio segments accurately with back-end API serving waveform data in either `.dat` or `. json` formats. In this application we are using a JSON file to serve the audio waveform data, which is constructed in accordance with a format Peaks.js supports. 
 
 When initializing the Peaks for this application we are providing a basic set of options to configure the Peaks instance. A comprehensive list of configurations can be found in their [GitHub repository](https://github.com/bbc/peaks.js#configuration).
 Most of these have default values and set to default when you initialize Peaks, except for `container`, `mediaElement`, and either of `dataUri` or `audioContext` Know more about using `dataUri` or `audioContext` [here](https://github.com/bbc/peaks.js#web-audio-based-waveforms).
