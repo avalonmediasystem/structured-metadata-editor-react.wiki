@@ -90,11 +90,13 @@ There are 3 state variables in the Redux store;
 1. _smData_: an array of elements from the structure.json. Every time a user performs an action to change the structure, an action is dispatched to the store to change this state variable 
 
 2. _peaksInstance_:  an object containing two properties; 
-* peaks: Peaks instance derived for the entire application. Every time an action is performed to change the structure, which has an impact on the Peaks instance, an action is dispatched to Redux store to update this state variable.
+* peaks: Peaks instance derived for the entire application, using Peaks.js `init()` function. Every time an action is performed to change the structure, which has an impact on the Peaks instance, an action is dispatched to Redux store to update this state variable. For an example: editing an existing timespan -> this will change the respective segment in the Peaks instance
 * events: Subscription to the ‘segments.dragged’ event using `rxjs` Observables. This event subscription is used to get the values from the Peaks library when a user is editing segments by dragging handles in the waveform
 
-3. _forms_: an object containing couple of Boolean values to maintain application-wide status for showing and hiding different action buttons and forms. This allows the application to maintain its data integrity by permitting only one action to be performed at a given time. For an example: when editing an item, all the other buttons and forms, which can be used to mutate data are disabled using a property within this state variable called ‘editingDisabled’. 
-
+3. _forms_: an object containing couple of Boolean values (all set to `false` at initialization) to maintain application-wide status for showing and hiding different UI components;
+* editingDisabled: this allows the application to maintain its data integrity by permitting only one action to be performed at a given time. For an example: when editing an item this Boolean values is used to disable all the other buttons and forms, which can be used to mutate data
+* structureRetrieved: this Boolean flag is used to conditionally suppress UI components that gets updated when the API call to fetch structure.json fails. In place of the relevant UI components, an alert for the error message is shown
+* waveformRetrieved: this functions similar to the `structureRetrieved` flag, instead of Structure.json this is set to `true` when Waveform.json is successfully retrieved
 
 <sup>1</sup>The root element/outer-most element in the structure must be present. The notion of an
 empty structure is a JSON with just one element with the type of ‘div’
