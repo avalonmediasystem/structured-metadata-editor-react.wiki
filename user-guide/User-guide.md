@@ -10,3 +10,6 @@ When creating an item in the Avalon Media System, a user can derive a structure 
 
 When an item is ingested it creates the top element of the structure with the title of the item. Therefore, when you open the editor, the heading element is created for you. The figures below show how it looks initially, the existing editor vs new editor. 
 
+|                                               |                                          |
+|-----------------------------------------------|------------------------------------------|
+| [[/user-guide/images/root-element-existing.png]] | [[/user-guide/images/root-element-new.png]] |
