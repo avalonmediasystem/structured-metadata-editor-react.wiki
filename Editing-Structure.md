@@ -46,7 +46,7 @@ To edit existing items, the new editor uses inline edit forms. To open an edit f
 2. Change the ‘Title’ field value 
 3. To save the new edits click on the save icon in the inline form, or cancel icon to close the form without saving 
 
-[[ /user-guide/images/edit-heading-new.png ]]
+<kbd>[[ /user-guide/images/edit-heading-new.png ]]</kbd>
 
 ### To edit a timespan;
 1. Click on the pencil icon in the time-span item, then 
@@ -55,7 +55,7 @@ To edit existing items, the new editor uses inline edit forms. To open an edit f
 2. Change the ‘Title’ field value by typing in, and to change the begin and end times; you can use any of the 2 options used when adding a new time-span 
 3. To save the new edits click on the save icon in the inline form, or cancel icon to close the form without saving 
 
-[[ /user-guide/images/edit-timespan-new.png ]]
+<kbd>[[ /user-guide/images/edit-timespan-new.png ]]</kbd>
 
 ## Drag and Drop Timespans
 
@@ -63,9 +63,9 @@ To move the existing timespans, to a different zone a ‘Drag-n-Drop' functional
 
 1. Click on the circle icon in the timespan item in the structure
 2. The editor shows the possible drop-zones for the selected timespan
-[[ /user-guide/images/drag-n-drop-before-new.png ]]
+<kbd>[[ /user-guide/images/drag-n-drop-before-new.png ]]</kbd>
 3. Drag the timespan into a preferred zone and release it
-[[ /user-guide/images/drag-n-drop-after-new.png ]]
+<kbd>[[ /user-guide/images/drag-n-drop-after-new.png ]]</kbd>
 4. Click on the circle icon again
 
 <sup>1</sup>When dragging the handles of the segment in the waveform, the handles will not move over
