@@ -1,8 +1,5 @@
 **[Home](Home)** > **[User Guide](User-guide)**
 
-[Usage in Avalon Media System](Usage-in-avalon-media-system)
-[Initial View](Initial-view)
-
 **[[Editing Structure]]**
 - [Add a New Heading](Add-a-new-heading)
 - [Add a New Timespan](Add-a-new-timespan)
