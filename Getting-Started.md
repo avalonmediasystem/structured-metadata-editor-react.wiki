@@ -49,7 +49,7 @@ yarn test
 
 ### Deploying
 
-This application is deployed using GitHub pages, which is set-up in the [`package.json`](https://github.com/avalonmediasystem/structured-metadata-editor-react/blob/master/package.json#L5). To deploy, 
+This application is deployed using GitHub pages, which is set-up in the [`package.json`](https://github.com/avalonmediasystem/structured-metadata-editor-react/blob/master/package.json). To deploy, 
 switch to `master` branch on your local machine, and make sure everything is up-to-date and then run,
 ```
 yarn deploy
