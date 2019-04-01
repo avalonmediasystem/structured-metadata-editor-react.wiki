@@ -1,3 +1,5 @@
+The editor allows only one action to be performed at a given time. When performing either of the actions below, all the other action buttons and icons will be disabled. In order to perform another action, the user must Save/Cancel the current action. 
+
 ## Add a New Heading
 
 To add a new heading to the structure; 
