@@ -12,12 +12,6 @@ The underlying technology used in this application is mainly ReactJS, along with
 
 ## Quick Navigation
 
-| Getting Started              | User Guide          | Developer Guide                  |
-|---------------------------------|-------------------------------|---------------------------|
-| [Getting Started](Getting-started)       | [User Guide](User-guide) | [Developer Guide](Developer-guide)|
-| A step-by-step guide to running Structural Metadata Editor | Detailed documentation on how to use the application with reference to the existing editor in Avalon Media System | A guide to developers |
-| Packaging for export |
-
 | Title | Description |
 |-------|-------------|
 | [Getting Started](Getting-started) | A step-by-step guide to running Structural Metadata Editor
